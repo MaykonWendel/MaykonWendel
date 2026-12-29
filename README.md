@@ -1,13 +1,12 @@
 <h1 align="center">Olá, sou o Maykon! 👋</h1>
 <br>
 
-  Sou estudante de Ciência da Computação na Universidade Federal do Ceará – Campus Quixadá, com foco em desenvolvimento como desenvolvedor full stack. Possuo experiência no desenvolvimento de aplicações modernas e escaláveis, utilizando tecnologias como C, C++, C#, Python, Java, JavaScript (Node.js), React, HTML5, CSS3, Kotlin, além de conhecimentos em ferramentas e frameworks voltados para o ecossistema de desenvolvimento back-end, front-end e mobile.
-  Meu trabalho é guiado por boas práticas de programação, padrões de projeto e atenção à performance, buscando sempre entregar soluções eficientes e de qualidade. Tenho interesse contínuo em aprender novas tecnologias, explorar arquiteturas inovadoras e contribuir para projetos que impactem positivamente o usuário final.
+  Sou estudante de Ciência da Computação na Universidade Federal do Ceará – Campus Quixadá, com atuação em Machine Learning e análise de dados. Tenho experiência na construção de aplicações modernas para web e mobile, utilizando C, C++, C#, Python, Java, JavaScript (Node.js), React, HTML5, CSS3 e Kotlin, além de ferramentas e frameworks de back-end e front-end. Na área de dados e inteligência artificial, trabalho com Python, pandas, scikit-learn, XGBoost, PyTorch e Hugging Face Transformers, do tratamento e da análise exploratória dos dados à modelagem, à avaliação criteriosa de modelos e à sua publicação em aplicações web. Meu trabalho é guiado por boas práticas de engenharia de software, padrões de projeto e atenção ao desempenho, com foco em entregar soluções eficientes, confiáveis e de qualidade. Tenho interesse contínuo em aprender novas tecnologias, explorar arquiteturas inovadoras e contribuir para projetos que gerem impacto positivo para o usuário final.
 <br>
 <br>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MaykonWendel&show_icons=true&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaykonWendel&layout=compact&theme=radical" />
+  <img src="./profile/stats.svg" alt="Estatísticas do GitHub" />
+  <img src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
 </p>
 
 #
